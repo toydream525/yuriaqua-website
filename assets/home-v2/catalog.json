@@ -12,8 +12,8 @@
       "Android",
       "HarmonyOS"
     ],
-    "status": "0.4.7 已发布",
-    "note": "鸿蒙工程压缩包支持系统分享，修复双存照片画幅不一致。",
+    "status": "0.5.0 已发布",
+    "note": "新增智能画质与透明水印背景，支持地点分量独立选择，修复长录像与多机型变焦。",
     "cover": "/assets/home-v2/sitecam-cover.webp",
     "coverAlt": "SiteCam 工程现场拍摄功能示意",
     "url": "/sitecam/",
