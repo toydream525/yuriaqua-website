@@ -12,8 +12,8 @@
       "Android",
       "HarmonyOS"
     ],
-    "status": "0.5.0 已发布",
-    "note": "新增智能画质与透明水印背景，支持地点分量独立选择，修复长录像与多机型变焦。",
+    "status": "0.5.1 已发布",
+    "note": "支持分别自定义四种水印标题和选择拍摄时间显示项，修复鸿蒙自动旋转倒置、工程编辑刷新与地点筛选问题。",
     "cover": "/assets/home-v2/sitecam-cover.webp",
     "coverAlt": "SiteCam 工程现场拍摄功能示意",
     "url": "/sitecam/",
